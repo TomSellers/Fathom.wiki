@@ -1,0 +1,5 @@
+1. A list of hosts and subnets is placed in **./lists/subnets.txt**. If you are dealing with large numbers of hosts or subnets I strongly recommend using comments to keep notes on the entries. Comments prefixed by the # sign are permitted in	this file. The comments can be on a line by themselves or after address entries.
+
+1. Edit **./lists/excludes-full.txt** and **./lists/exclude-recon.txt** and add any hosts or subnets that you want to **PREVENT** the scanning scripts from running nmap against. I strongly recommend using comments to document what addresses are being excluded and why. Be warned that if you have data for a host in the **./logs** directory it will be deleted if that host is later added to an exclusion list and one of the Fathom scan scripts is run against it. This is due to the script calling Nmap, which initializes the files and then skips the host as instructed by the inclusion list.
+
+1. Next run **./util-genlist.sh** to convert the subnets.txt file into two lists, **./lists/scanlist.txt** and **./lists/scanlist-random.txt**, that will be used by sweep-full.sh and sweep-recon.sh later.
