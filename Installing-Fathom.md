@@ -4,7 +4,7 @@ Fathom requires Ruby.  I strongly recommend at least version 1.9.  You can insta
 
     sudo apt-get install ruby
 
-Fathom requires Kris Katterjohn's nmap-parser library ( https://rubygems.org/gems/nmap-parser )
+Fathom requires [Kris Katterjohn's](https://www.openhub.net/accounts/katterjohn) nmap-parser library ( https://rubygems.org/gems/nmap-parser )
 
     sudo gem install nmap-parser
 
