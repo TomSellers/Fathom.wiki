@@ -1,4 +1,4 @@
-Installing Nmap from the Subversion repo is not required.  You can install it using your distribution's packaging system or by using the instructions at the official download site at https://nmap.org/download.html.  That being said, I prefer to use the absolute latest version of Nmap since it includes new scripts, fixes, and version detection.
+You can install Nmap using your distribution's packaging system or by using the instructions at the official download site at https://nmap.org/download.html.  That being said, I prefer to use the absolute latest version of Nmap since it includes new scripts, fixes, and version detection.  Some instructions for doing so as well as keeping it up to date can be found below.
 
 Install dependencies on Ubuntu
 
