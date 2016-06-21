@@ -5,3 +5,8 @@
 [Installing Nmap from SVN](https://github.com/TomSellers/Fathom/wiki/Installing-Nmap-from-SVN)
 
 [Basic Configuration](https://github.com/TomSellers/Fathom/wiki/Basic-Configuration)
+
+***
+Usage and Examples
+
+[fathom.rb](https://github.com/TomSellers/Fathom/wiki/fathom.rb)
