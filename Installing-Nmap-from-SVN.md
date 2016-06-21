@@ -6,19 +6,21 @@ Create directory structure for holding Nmap code. I use **/custom/nmap-dev**
 
     sudo mkdir -p /custom/nmap-dev
 
-Set permissions so you can work in the directory.  Here is how you do it for just you:
+Set permissions so you can work in the directory.  There are a couple of ways to do it.
 
-    sudo chown -R $USER /custom
-    sudo chgrp -R $USER /custom
+1. Here is how you do it for just you.
 
-Here is a better way that creates a group and sets the permissions based on that group.
+        sudo chown -R $USER /custom
+        sudo chgrp -R $USER /custom
 
-    sudo groupadd scanners
-    sudo usermod -a -G scanners $USER
-    sudo chgrp -R scanners /custom
+1. Here is a better way that creates a group named scanners and sets the permissions based on that group. You can name the group differently as needed and then add more members to it later using usermod as seen below.
+
+        sudo groupadd scanners
+        sudo usermod -a -G scanners $USER
+        sudo chgrp -R scanners /custom
 
 
-[Checkout Nmap from the Subversion repository](https://nmap.org/book/install.html#inst-svn)
+Checkout Nmap from the Subversion repository. The official documentation can be found at https://nmap.org/book/install.html#inst-svn
 
     cd /custom/nmap-dev
     svn co https://svn.nmap.org/nmap
