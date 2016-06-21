@@ -10,3 +10,5 @@
 Usage and Examples
 
 [fathom.rb](https://github.com/TomSellers/Fathom/wiki/fathom.rb)
+
+[cert-query.rb](https://github.com/TomSellers/Fathom/wiki/cert-query.rb)
