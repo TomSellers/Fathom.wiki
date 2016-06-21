@@ -13,7 +13,7 @@ Set permissions so you can work in the directory.  There are a couple of ways to
         sudo chown -R $USER /custom
         sudo chgrp -R $USER /custom
 
-1. Here is a better way that creates a group named scanners and sets the permissions based on that group. You can name the group differently as needed and then add more members to it later using usermod as seen below.
+1. Here is a better way that creates a group named **scanners** and sets the permissions based on that group. You can name the group differently as needed and then add more members to it later using usermod as seen below.
 
         sudo groupadd scanners
         sudo usermod -a -G scanners $USER
