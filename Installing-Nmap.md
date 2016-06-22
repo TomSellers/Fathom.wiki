@@ -38,7 +38,7 @@ Compile Nmap without Zenmap
 
 Check to make sure that Nmap is ok, the correct version, and has been compiled with openssl
 
-    nmap -v
+    nmap -V
 
     Nmap version 7.12SVN ( https://nmap.org )
     Platform: x86_64-unknown-linux-gnu
