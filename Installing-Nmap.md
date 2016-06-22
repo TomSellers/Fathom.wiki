@@ -84,6 +84,7 @@ After you know this process is working you can cleanly update to the latest code
     # Uncomment the two lines below to do this
     
     if [ -d "$CUST_SCRIPT" ]; then
+      echo
       echo "Copying data from $CUST_SCRIPT"
       cp $CUST_SCRIPT/*.nse /usr/local/share/nmap/scripts
       chmod -x /usr/local/share/nmap/scripts/*.nse
