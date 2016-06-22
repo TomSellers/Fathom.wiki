@@ -2,7 +2,7 @@
 
 [Installing Fathom](https://github.com/TomSellers/Fathom/wiki/Installing-Fathom)
 
-[Installing Nmap from SVN](https://github.com/TomSellers/Fathom/wiki/Installing-Nmap-from-SVN)
+[Installing Nmap](https://github.com/TomSellers/Fathom/wiki/Installing-Nmap)
 
 [Basic Configuration](https://github.com/TomSellers/Fathom/wiki/Basic-Configuration)
 
