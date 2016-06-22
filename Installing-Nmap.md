@@ -49,17 +49,50 @@ Check to make sure that Nmap is ok, the correct version, and has been compiled w
 
 After you know this process is working you can cleanly update to the latest code from the Nmap Subversion repository using the following commands.  I typically do this using a bash script. There are a few extra steps in there that will help remove any code that you or others may have added during script testing, etc.
 
-    cd /custom/nmap-dev/nmap
+    #!/bin/bash
+    
+    
+    # Locations used
+    # **************************************************************************
+    # Location of checked out Nmap code
+    # WARNING: Contents WILL BE ***DELETED*** and rebuilt as part of this process
+    NMAP_SVN="/custom/nmap-dev/nmap"
+    
+    # Location where custom Nmap scripts are stored
+    CUST_SCRIPT="/custom/scripts"
+    # **************************************************************************
+    
+    
+    
+    cd $NMAP_SVN || exit
+    
+    # Delete everything except .svn in the checked out version of Nmap.
+    # This ensures that modifications and extra files are not kept.
+    sudo rm -rf $NMAP_SVN/*[!.svn]* $NMAP_SVN/.[!svn]*
 
-    sudo rm -rf /custom/nmap-dev/nmap/*[!.svn]* /custom/nmap-dev/nmap/.[!svn]*
-    svn revert -R /custom/nmap-dev/nmap
+    # Get the latest code from Nmap SVN
+    svn revert -R $NMAP_SVN
     svn up
-
+    
     ./configure --without-zenmap
     make clean
     sudo make install
     cd ..
+
+    # The following commands copy the NSE scripts from there to the
+    # correct Nmap location and change permissions
+    # Uncomment the two lines below to do this
+    
+    if [ -d "$CUST_SCRIPT" ]; then
+      echo "Copying data from $CUST_SCRIPT"
+      cp $CUST_SCRIPT/*.nse /usr/local/share/nmap/scripts
+      chmod -x /usr/local/share/nmap/scripts/*.nse
+    fi
+
+    # Rebuild the Nmap script database
+    cd $NMAP_SVN/.. || exit
     sudo nmap --script-updatedb
+
 
 To see commits and descriptions for the currently checked out code:
 
