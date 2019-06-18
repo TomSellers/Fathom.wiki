@@ -2,7 +2,7 @@ You can install Nmap using your distribution's packaging system or by using the 
 
 Install dependencies on Ubuntu
 
-    sudo apt-get install build-essential autoconf libssl-dev subversion
+    sudo apt-get install build-essential flex bison autoconf libssl-dev subversion
 
 Create directory structure for holding Nmap code. I use **/custom/nmap-dev**
 
